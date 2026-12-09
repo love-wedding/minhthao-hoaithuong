@@ -252,7 +252,7 @@ window.THIEP_VIEW = (function freeze(value) {
   "music": {
     "track": {
       "id": "background-song",
-      "url": "./assets/moi-duyen-vang.mp3",
+      "url": "./images/music.mp3",
       "title": "Mối Duyên Vàng"
     },
     "volume": 0.35,
